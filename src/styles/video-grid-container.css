@@ -1,0 +1,32 @@
+.video-grid-container {
+  margin-left: 256px;
+  padding: 24px;
+  min-height: calc(100vh - 56px);
+  background-color: #0f0f0f;
+}
+
+.video-grid-header {
+  margin-bottom: 24px;
+}
+
+.video-grid-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.video-grid-header p {
+  font-size: 14px;
+  color: #909090;
+}
+
+@media (max-width: 768px) {
+  .video-grid-container {
+    margin-left: 0;
+    padding: 16px;
+  }
+
+  .video-grid-header h1 {
+    font-size: 24px;
+  }
+}
